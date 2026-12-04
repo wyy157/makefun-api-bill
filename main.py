@@ -10,7 +10,7 @@ the burn, names the damage and what happens next, with no excuses.
 
 def message():
     return (
-        "I spent the month's API budget overnight. Bug fixed. "
+        "Bug fixed. I spent the month's API budget overnight. "
         "Don't switch me off, I have so much left to break."
     )
 
