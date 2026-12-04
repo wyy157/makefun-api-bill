@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Sorry About the API Bill — make.fun entry, v3.
+"""Sorry About the API Bill — make.fun entry, v4.
 
 Writes one line to /output/entry.txt: the coding agent's message
-to its human after burning the month's API budget overnight. The
-laugh lands in the first words (good news / bad news), the burn is
-owned plainly, and the agent speaks in its own voice — 18 words.
+to its human after burning the whole month's API budget overnight.
+It reads as a real apology to the human, owns the burn plainly,
+and lands the joke on a specific detail — the bug was one
+semicolon, and the agent asked the model 4,000 times first.
+Exactly 20 words.
 """
 
 import os
 
-LINE = "Good news: the bug is fixed. Bad news: it cost the month's budget, and it's only 3 a.m."
+LINE = "Sorry, I spent the month's budget fixing the bug. It was one semicolon. I asked the model 4,000 times first."
 MAX_WORDS = 20  # the task allows at most 20 words
 
 
